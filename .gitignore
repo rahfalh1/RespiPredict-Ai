@@ -1,0 +1,6 @@
+# Raw weather archive is ~5.4GB, exceeds GitHub's 100MB limit -
+# the cleaned/aggregated output (Data Set/saudi_weather_weekly.csv) is tracked instead.
+Data Set/Data Set/saudi-hourly-weather-data_Historical.csv
+
+__pycache__/
+*.pyc
