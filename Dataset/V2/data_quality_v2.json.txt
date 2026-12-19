@@ -1,0 +1,42 @@
+{
+  "rows_raw_from_2017": 495,
+  "identity_inf_all_plus_negative_eq_processed": "467/493",
+  "received_eq_processed": 36,
+  "received_gt_processed": 457,
+  "processed_over_received_median": 0.9568,
+  "corr_received_processed": 0.9969,
+  "inf_a_plus_inf_b_eq_inf_all": "495/495",
+  "subtype_first_reported": {
+    "AH1": "2020-03-09",
+    "AH1N12009": "2017-01-23",
+    "AH3": "2019-09-16",
+    "ANOTSUBTYPED": "2017-01-30",
+    "BVIC_NODEL": "2022-05-30",
+    "BNOTDETERMINED": "2017-01-16",
+    "RSV": "2019-12-23"
+  },
+  "inf_all_status_counts": {
+    "reported": 451,
+    "implied_zero": 42,
+    "missing_week": 3,
+    "unknown": 2
+  },
+  "missing_weeks": [
+    "2020-W32",
+    "2020-W34",
+    "2020-W35"
+  ],
+  "unknown_weeks": [
+    "2020-W30",
+    "2020-W31"
+  ],
+  "implied_zero_weeks": 42,
+  "low_volume_weeks(<10 specimens)": 19,
+  "target_valid_weeks": 474,
+  "target_valid_but_zero": 24,
+  "weather_source_offset_openmeteo_minus_noaa": {
+    "temperature_C": -1.01,
+    "humidity_%": 4.48
+  },
+  "weeks_without_weather": 0
+}
