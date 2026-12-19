@@ -1,0 +1,15 @@
+# Exact versions used to produce the reported results (Python 3.13.18, Linux x86_64, CPU only)
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.10.0
+statsmodels==0.15.0
+lightgbm==4.7.0
+torch==2.15.0
+joblib==1.6.0
+matplotlib==3.11.2
+shap==0.54.1
+pytest==9.1.1
+# dashboard
+streamlit==1.68.0
+plotly==7.2.0
