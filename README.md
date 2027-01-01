@@ -113,13 +113,13 @@ Dashboard Features
 ## Dashboard Screenshots
 
 ### Dashboard Overview
-![Dashboard Overview](docs/images/Dashboard Overview.jpg)
+![Dashboard Overview](docs/images/Dashboard Overview .jpg)
 
 ### Forecast Visualization
-![Forecast Visualization](docs/images/Forecast Visualization.jpg)
+![Forecast Visualization](docs/images/Forecast Visualization .jpg)
 
 ### Model Performance Comparison
-![Model Performance Comparison](docs/images/Model Performance Comparison.jpg)
+![Model Performance Comparison](docs/images/Model Performance Comparison .jpg)
 Technologies and Libraries
 
 The project was developed using Python and the following technologies:
