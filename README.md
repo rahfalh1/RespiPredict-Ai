@@ -108,21 +108,17 @@ Dashboard Features
 * Forecast Visualization: Displays predicted influenza positivity rates across different forecasting horizons.
 * Model Performance Comparison: Enables exploration and comparison of forecasting model performance.
 
-Dashboard Screenshots
 
-Add your dashboard screenshots below:
+## Dashboard Screenshots
 
-1. Dashboard Overview
+### 1. Dashboard Overview
+![Dashboard Overview](screenshots/Dashboard Overview.jpg)
 
-<!-- Add dashboard overview screenshot here -->
+### 2. Forecast Visualization
+![Forecast Visualization](screenshots/Forecast Visualization.jpg)
 
-2. Forecast Visualization
-
-<!-- Add forecast visualization screenshot here -->
-
-3. Model Performance Comparison
-
-<!-- Add model comparison screenshot here -->
+### 3. Model Performance Comparison
+![Model Performance Comparison](screenshots/Model Performance Comparison.jpg)
 
 Technologies and Libraries
 
